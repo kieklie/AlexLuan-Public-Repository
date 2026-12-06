@@ -11,7 +11,7 @@ jobs:
     steps:
       - name: Checkin
         run: |
-          curl -X POST "https://glados.cloud/api/user/checkin" \
+          curl -X POST "https://glados.network/console/checkin" \
             -H "cookie: ${{ secrets.GLADOS_COOKIE }}" \
             -H "content-type: application/json" \
             -H "referer: https://glados.cloud/console/checkin" \
